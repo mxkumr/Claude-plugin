@@ -1,0 +1,23 @@
+{
+  "name": "manish-marketplace",
+  "displayName": "Manish Organization Marketplace",
+  "version": "1.0.0",
+  "owner": {
+    "name": "manish",
+    "email": "kontakt@manish.de"
+  },
+  "description": "Organization talent files: shared skills for Claude Code",
+  "plugins": [
+    {
+      "name": "manish-claude-plugin",
+      "displayName": "manish Claude Plugin",
+      "version": "0.2.0",
+      "description": "Organization talent files for Claude Code: skills, agents, hooks, and MCP configuration.",
+      "source": "./plugins/manish-claude-plugin",
+      "author": {
+        "name": "manish",
+        "email": "kontakt@manish.de"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+    "name": "manish personal plugin",
+    "description": "Organization talent files for Copilot CLI: skills, agents, hooks, and MCP configuration.",
+    "version": "0.2.0",
+    "author": {
+        "name": "manish",
+        "email": "kontakt@manish.de"
+    },
+    "license": "unlicensed",
+    "keywords": ["copilot", "organization", "skills", "agents", "mcp"],
+    "agents": "agents/",
+    "skills": "skills/",
+    "hooks": "hooks.json",
+    "mcpServers": ".mcp.json"
+}

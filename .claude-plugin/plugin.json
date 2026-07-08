@@ -1,0 +1,16 @@
+{
+  "name": "manish-claude-plugin",
+  "displayName": "manish Claude Plugin",
+  "version": "0.2.0",
+  "description": "Organization talent files for Claude Code: skills, agents, hooks, and MCP configuration.",
+  "author": {
+    "name": "manish",
+    "email": "kontakt@manish.de"
+  },
+  "license": "unlicensed",
+  "keywords": ["organization", "skills", "agents", "mcp"],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./.mcp.json"
+}

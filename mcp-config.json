@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "talents": [
+    {
+        "name": "clean-code",
+        "type": "skill",
+        "path": "skills/clean-code/SKILL.md",
+        "owner": "manish",
+        "keywords": ["clean code", "manish", "review", "refactor"]
+    }
+  ]
+}
